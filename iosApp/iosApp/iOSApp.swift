@@ -6,8 +6,14 @@ import FirebaseMessaging
 
 class AppDelegate: NSObject, UIApplicationDelegate {
 
+      var window: UIWindow?
+
   func application(_ application: UIApplication,
-                   didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey : Any]? = nil) -> Bool {
+                   didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey : Any]?) -> Bool {
+
+      let statusBarAppearance = UIView(frame: UIApplication.shared.statusBarFrame)
+      statusBarAppearance.backgroundColor = .clear
+      window?.addSubview(statusBarAppearance)
 
       FirebaseApp.configure()
       NotifierManager.shared.initialize(configuration: NotificationPlatformConfigurationIos(showPushNotification: true))

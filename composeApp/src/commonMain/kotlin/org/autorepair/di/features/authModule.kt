@@ -5,6 +5,7 @@ import dev.gitlive.firebase.auth.auth
 import org.autorepair.data.repository.AuthRepositoryImpl
 import org.autorepair.domain.repository.AuthRepository
 import org.autorepair.presentation.login.LoginScreenModel
+import org.autorepair.presentation.loginregister.LoginRegisterScreenModel
 import org.autorepair.presentation.signup.SignUpScreenModel
 import org.koin.dsl.module
 
@@ -23,6 +24,10 @@ val authModule = module {
             authRepository = get(),
             userRepository = get()
         )
+    }
+
+    factory {
+        LoginRegisterScreenModel()
     }
 
     factory {

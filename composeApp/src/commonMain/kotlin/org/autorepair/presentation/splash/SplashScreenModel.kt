@@ -28,7 +28,7 @@ class SplashScreenModel(
                         UserRole.USER -> SplashEvent.NavigateToUserHome
                     }
                 } else {
-                    SplashEvent.NavigateToLogin
+                    SplashEvent.NavigateToLoginRegister
                 }
                 mutableEvent.emit(event)
             }

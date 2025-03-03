@@ -38,7 +38,7 @@ fun Screen.SplashContent() {
     LaunchedEffect(true) {
         screenModel.events.collect {
             when (it) {
-                SplashEvent.NavigateToLogin -> navigator.replace(LoginScreen)
+                SplashEvent.NavigateToLoginRegister -> navigator.replace(LoginRegisterScreen)
                 SplashEvent.NavigateToUserHome -> navigator.replace(UserTabScreen)
                 SplashEvent.NavigateToMechanicHome -> navigator.replace(MechanicTabScreen)
                 SplashEvent.NavigateToManagerHome -> navigator.replace(ManagerTabScreen)

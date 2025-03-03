@@ -6,7 +6,7 @@
     <string name="password">PASSWORD</string>
     <string name="confirm_password">CONFIRM PASSWORD</string>
     <string name="login">Login</string>
-    <string name="login2">LOGIN</string>
+    <string name="login2">LOG IN</string>
     <string name="dont_have_an_account">Dont have an account?</string>
     <string name="already_have_an_account">Already have an account?</string>
     <string name="sign_up">Sign up</string>
@@ -21,4 +21,5 @@
     <string name="log_out">Log out</string>
     <string name="message">Message...</string>
     <string name="passwords_do_not_match">Passwords do NOT match</string>
+    <string name="register">REGISTER</string>
 </resources>

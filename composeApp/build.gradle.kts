@@ -127,6 +127,9 @@ android {
         implementation(libs.compose.ui.tooling.preview.android)
     }
 }
+dependencies {
+    implementation(libs.espresso.core)
+}
 
 multiplatformResources{
     multiplatformResourcesPackage = "org.autorepair" // required
