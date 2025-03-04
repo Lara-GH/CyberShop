@@ -1,11 +1,11 @@
-package org.autorepair.presentation.loginregister
+package org.autorepair.presentation.loginsignup
 
-data class LoginRegisterState(
+data class LoginSignUpState(
     val formEnabled: Boolean,
     val isLoading: Boolean
 ) {
     companion object {
-        val Init = LoginRegisterState(
+        val Init = LoginSignUpState(
             formEnabled = true,
             isLoading = false
         )

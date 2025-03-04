@@ -33,20 +33,20 @@ import dev.icerock.moko.resources.compose.fontFamilyResource
 import dev.icerock.moko.resources.compose.painterResource
 import dev.icerock.moko.resources.compose.stringResource
 import org.autorepair.MR
-import org.autorepair.presentation.loginregister.LoginRegisterEvent
-import org.autorepair.presentation.loginregister.LoginRegisterScreenModel
+import org.autorepair.presentation.loginsignup.LoginSignUpEvent
+import org.autorepair.presentation.loginsignup.LoginSignUpScreenModel
 
-object LoginRegisterScreen : Screen {
+object LoginSignUpScreen : Screen {
 
     @Composable
     override fun Content() {
-        LoginRegisterContent()
+        LoginSignUpContent()
     }
 }
 
 @Composable
-fun Screen.LoginRegisterContent() {
-    val screenModel = getScreenModel<LoginRegisterScreenModel>()
+fun Screen.LoginSignUpContent() {
+    val screenModel = getScreenModel<LoginSignUpScreenModel>()
     val state by screenModel.state.collectAsState()
     val navigator = LocalNavigator.currentOrThrow
 
@@ -79,7 +79,7 @@ fun Screen.LoginRegisterContent() {
                 Spacer(modifier = Modifier.weight(0.088f))
 
                 Button(
-                    onClick = { /* Действие для первой кнопки */ },
+                    onClick = { screenModel.onLoginClick() },
                     modifier = Modifier.fillMaxWidth(0.65f)
                         .height(56.dp),
                     shape = RectangleShape
@@ -97,7 +97,7 @@ fun Screen.LoginRegisterContent() {
                 Spacer(modifier = Modifier.weight(0.018f))
 
                 Button(
-                    onClick = { /* Действие для второй кнопки */ },
+                    onClick = { screenModel.onSignUpClick() },
                     modifier = Modifier.fillMaxWidth(0.65f)
                         .height(56.dp),
                     shape = RectangleShape,
@@ -105,7 +105,7 @@ fun Screen.LoginRegisterContent() {
                     border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary)
                 ) {
                     Text(
-                        text = stringResource(MR.strings.register),
+                        text = stringResource(MR.strings.sign_up2),
                         color = MaterialTheme.colorScheme.secondary,
                         style = TextStyle(
                             fontFamily = fontFamilyResource(MR.fonts.ChakraPetch.bold),
@@ -113,7 +113,17 @@ fun Screen.LoginRegisterContent() {
                         )
                     )
                 }
-                Spacer(modifier = Modifier.weight(0.358f))
+                Spacer(modifier = Modifier.weight(0.3f))
+
+                Text(
+                    text = stringResource(MR.strings.version),
+                    color = MaterialTheme.colorScheme.background,
+                    style = TextStyle(
+                        fontFamily = fontFamilyResource(MR.fonts.Roboto.regular),
+                        fontSize = 14.sp,
+                    )
+                )
+                Spacer(modifier = Modifier.height(30.dp))
             }
         }
     }
@@ -121,8 +131,8 @@ fun Screen.LoginRegisterContent() {
     LaunchedEffect(true) {
         screenModel.events.collect { event ->
             when (event) {
-                is LoginRegisterEvent.NavigateToLogin -> navigator.replace(LoginScreen)
-                is LoginRegisterEvent.NavigateToRegister -> navigator.replace(SignUpScreen)
+                is LoginSignUpEvent.NavigateToLogin -> navigator.replace(LoginScreen)
+                is LoginSignUpEvent.NavigateToSignUp -> navigator.replace(SignUpScreen)
             }
         }
     }
