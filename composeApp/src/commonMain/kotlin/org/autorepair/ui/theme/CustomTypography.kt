@@ -15,16 +15,14 @@ fun CustomTypography(): Typography {
 
     return Typography(
         body1 = TextStyle(
-            fontFamily = fontFamilyResource(MR.fonts.Montserrat.extraBold),
-            fontWeight = FontWeight.ExtraBold,
+            fontFamily = fontFamilyResource(MR.fonts.Roboto.regular),
             fontSize = 18.sp,
-            color = MaterialTheme.colorScheme.onBackground
+            color = MaterialTheme.colorScheme.background
         ),
         body2 = TextStyle(
-            fontFamily = fontFamilyResource(MR.fonts.Montserrat.extraBold),
-            fontWeight = FontWeight.ExtraBold,
-            fontSize = 12.sp,
-            color = MaterialTheme.colorScheme.outline
+            fontFamily = fontFamilyResource(MR.fonts.Roboto.regular),
+            fontSize = 14.sp,
+            color = MaterialTheme.colorScheme.background
         ),
         h1 = TextStyle(
             fontFamily = fontFamilyResource(MR.fonts.Montserrat.extraBold),

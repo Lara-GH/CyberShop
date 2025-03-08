@@ -3,7 +3,7 @@ package org.autorepair.ui
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -50,9 +50,10 @@ fun Screen.LoginSignUpContent() {
     val state by screenModel.state.collectAsState()
     val navigator = LocalNavigator.currentOrThrow
 
-    Box(
+    BoxWithConstraints(
         modifier = Modifier.fillMaxSize()
     ) {
+        val boxHeight = maxHeight
         Image(
             painter = painterResource(MR.images.login),
             contentDescription = null,
@@ -69,19 +70,19 @@ fun Screen.LoginSignUpContent() {
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                Spacer(modifier = Modifier.weight(0.32f))
+                Spacer(modifier = Modifier.height(boxHeight * 0.32f))
                 Image(
                     painter = painterResource(MR.images.logo),
                     contentDescription = null,
                     modifier = Modifier.fillMaxWidth(0.72f),
                     contentScale = ContentScale.Crop
                 )
-                Spacer(modifier = Modifier.weight(0.088f))
+                Spacer(modifier = Modifier.height(boxHeight * 0.091f))
 
                 Button(
                     onClick = { screenModel.onLoginClick() },
-                    modifier = Modifier.fillMaxWidth(0.65f)
-                        .height(56.dp),
+                    modifier = Modifier.fillMaxWidth(0.66f)
+                        .height(boxHeight * 0.07f),
                     shape = RectangleShape
                 ) {
                     Text(
@@ -94,12 +95,12 @@ fun Screen.LoginSignUpContent() {
                     )
                 }
 
-                Spacer(modifier = Modifier.weight(0.018f))
+                Spacer(modifier = Modifier.height(boxHeight * 0.018f))
 
                 Button(
                     onClick = { screenModel.onSignUpClick() },
-                    modifier = Modifier.fillMaxWidth(0.65f)
-                        .height(56.dp),
+                    modifier = Modifier.fillMaxWidth(0.66f)
+                        .height(boxHeight * 0.07f),
                     shape = RectangleShape,
                     colors = ButtonDefaults.buttonColors(containerColor = Color.Transparent),
                     border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary)
@@ -113,7 +114,7 @@ fun Screen.LoginSignUpContent() {
                         )
                     )
                 }
-                Spacer(modifier = Modifier.weight(0.3f))
+                Spacer(modifier = Modifier.height(boxHeight * 0.3f))
 
                 Text(
                     text = stringResource(MR.strings.version),
@@ -123,7 +124,7 @@ fun Screen.LoginSignUpContent() {
                         fontSize = 14.sp,
                     )
                 )
-                Spacer(modifier = Modifier.height(30.dp))
+                Spacer(modifier = Modifier.height(boxHeight * 0.03f))
             }
         }
     }

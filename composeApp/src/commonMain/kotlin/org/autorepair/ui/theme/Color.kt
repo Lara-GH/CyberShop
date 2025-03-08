@@ -10,9 +10,10 @@ val md_theme_light_primaryContainer = Color(0xFFF9CB9C)
 val md_theme_light_secondary = Color(0xFFE142F1)
 
 //val md_theme_light_onSecondary = Color(0xFFFFFFFF)
-val md_theme_light_secondaryContainer = Color(0xFF000000)
+val md_theme_light_secondaryContainer = Color(0xFF1B1B1B)
 
-//val md_theme_light_onSecondaryContainer = Color(0xFF041F20)
+val md_theme_light_onSecondaryContainer = Color(0xFF6C6C6C)
+
 //val md_theme_light_tertiary = Color(0xFF4C5F7C)
 //val md_theme_light_onTertiary = Color(0xFFFFFFFF)
 //val md_theme_light_tertiaryContainer = Color(0xFFD3E3FF)

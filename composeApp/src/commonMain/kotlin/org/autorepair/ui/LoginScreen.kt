@@ -171,7 +171,6 @@ fun LoginForm(
             value = email,
             onValueChange = onEmailChange,
             labelText = stringResource(MR.strings.email),
-            leadingIcon = Icons.Filled.Email,
             textStyle1 = CustomTypography().body1,
             textStyle2 = CustomTypography().body2,
             colors = TextFieldDefaults.textFieldColors(
@@ -194,7 +193,6 @@ fun LoginForm(
             value = password,
             onValueChange = onPasswordChange,
             labelText = stringResource(MR.strings.password),
-            leadingIcon = Icons.Filled.Lock,
             visualTransformation = PasswordVisualTransformation(),
             textStyle1 = CustomTypography().body1,
             textStyle2 = CustomTypography().body2,
@@ -330,7 +328,6 @@ fun CustomTextField(
     value: String,
     onValueChange: (String) -> Unit,
     labelText: String,
-    leadingIcon: ImageVector,
     visualTransformation: VisualTransformation = VisualTransformation.None,
     textStyle1: TextStyle,
     textStyle2: TextStyle,
@@ -341,14 +338,6 @@ fun CustomTextField(
             modifier = modifier.fillMaxWidth()
                 .background(color = MaterialTheme.colorScheme.background)
                 .onFocusChanged { onFocusChanged(focusedField) },
-            leadingIcon = {
-                Icon(
-                    imageVector = leadingIcon,
-                    contentDescription = "Localized description",
-                    modifier = Modifier.size(24.dp),
-                    tint = MaterialTheme.colorScheme.outline,
-                )
-            },
             visualTransformation = visualTransformation,
             enabled = enabled,
             value = value,

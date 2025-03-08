@@ -12,6 +12,7 @@ private val LightColorScheme = lightColorScheme(
     onPrimary = md_theme_light_onPrimary,
     secondary = md_theme_light_secondary,
     secondaryContainer = md_theme_light_secondaryContainer,
+    onSecondaryContainer = md_theme_light_onSecondaryContainer,
     background = md_theme_light_background,
     onBackground = md_theme_light_onBackground,
     outline = md_theme_light_outline,

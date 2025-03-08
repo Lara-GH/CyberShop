@@ -23,4 +23,14 @@
     <string name="passwords_do_not_match">Passwords do NOT match</string>
     <string name="register">REGISTER</string>
     <string name="version">v 0.0034</string>
+    <string name="you_dont_seem">You don't seem to be in our system.</string>
+    <string name="you_dont_seem_2">Please sign up. If you have an account,</string>
+    <string name="you_dont_seem_3">please log in.</string>
+    <string name="your_phone">Your phone</string>
+    <string name="your_name">Your name</string>
+    <string name="got_an_account">Got an account?</string>
+    <string name="log_in">Log in</string>
+    <string name="next">NEXT</string>
+    <string name="continue_with">Continue with:</string>
+
 </resources>
