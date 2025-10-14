@@ -174,7 +174,7 @@ fun LoginForm(
             textStyle1 = CustomTypography().body1,
             textStyle2 = CustomTypography().body2,
             colors = TextFieldDefaults.textFieldColors(
-                backgroundColor = Color.Transparent,
+                backgroundColor = Color.Gray,
                 unfocusedIndicatorColor = MaterialTheme.colorScheme.outline,
                 focusedIndicatorColor = MaterialTheme.colorScheme.primary,
                 cursorColor = MaterialTheme.colorScheme.primary
@@ -197,7 +197,7 @@ fun LoginForm(
             textStyle1 = CustomTypography().body1,
             textStyle2 = CustomTypography().body2,
             colors = TextFieldDefaults.textFieldColors(
-                backgroundColor = Color.Transparent,
+                backgroundColor = Color.Gray,
                 unfocusedIndicatorColor = MaterialTheme.colorScheme.outline,
                 focusedIndicatorColor = MaterialTheme.colorScheme.primary,
                 cursorColor = MaterialTheme.colorScheme.primary

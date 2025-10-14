@@ -2,6 +2,7 @@ package org.autorepair.ui
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.BottomNavigation
@@ -61,6 +62,7 @@ fun Screen.UserTabContent() {
             bottomBar = {
                 BottomNavigation(
                     backgroundColor = MaterialTheme.colorScheme.background,
+                    modifier = Modifier.height(70.dp)
                 ) {
                     TabNavigationItem(AutoRepairTab.HomeTab)
                     TabNavigationItem(AutoRepairTab.CarsTab)
@@ -83,16 +85,16 @@ private fun RowScope.TabNavigationItem(tab: Tab) {
             tab.options.title.let {
                 androidx.compose.material3.Text(
                     text = tab.options.title,
-                    style = TextStyle(fontSize = 10.sp),
+                    style = TextStyle(fontSize = 12.sp),
                     color = if (isSelected) {
-                        MaterialTheme.colorScheme.primary
+                        MaterialTheme.colorScheme.tertiary
                     } else {
                         MaterialTheme.colorScheme.onBackground
                     }
                 )
             }
         },
-        modifier = Modifier.size(24.dp).align(Alignment.CenterVertically),
+//        modifier = Modifier.size(40.dp).align(Alignment.CenterVertically),
         selected = tabNavigator.current == tab,
         onClick = { tabNavigator.current = tab },
         icon = {
@@ -100,8 +102,9 @@ private fun RowScope.TabNavigationItem(tab: Tab) {
                 androidx.compose.material3.Icon(
                     painter = it,
                     contentDescription = tab.options.title,
+                    modifier = Modifier.size(36.dp),
                     tint = if (isSelected) {
-                        MaterialTheme.colorScheme.primary
+                        MaterialTheme.colorScheme.tertiary
                     } else {
                         MaterialTheme.colorScheme.onBackground
                     }

@@ -27,7 +27,7 @@ sealed class AutoRepairTab {
     object HomeTab : Tab {
         override val options: TabOptions
             @Composable
-            get() = createTabOptions("Home", painterResource(MR.images.home), 0u)
+            get() = createTabOptions("Home", painterResource(MR.images.home_new_off), 0u)
 
         @Composable
         override fun Content() {
@@ -38,7 +38,7 @@ sealed class AutoRepairTab {
     object CarsTab : Tab {
         override val options: TabOptions
             @Composable
-            get() = createTabOptions("Cars", painterResource(MR.images.car4), 1u)
+            get() = createTabOptions("Cars", painterResource(MR.images.cars_new_off), 1u)
 
         @Composable
         override fun Content() {
@@ -60,7 +60,7 @@ sealed class AutoRepairTab {
     object SettingsTab : Tab {
         override val options: TabOptions
             @Composable
-            get() = createTabOptions("Settings", painterResource(MR.images.settings), 3u)
+            get() = createTabOptions("Profile", painterResource(MR.images.profile_new_off), 4u)
 
         @Composable
         override fun Content() {
@@ -71,7 +71,7 @@ sealed class AutoRepairTab {
     object BodyShopTab : Tab {
         override val options: TabOptions
             @Composable
-            get() = createTabOptions("BodyShop", painterResource(MR.images.bodyshop), 4u)
+            get() = createTabOptions("Shop", painterResource(MR.images.shop_new_off), 3u)
 
         @Composable
         override fun Content() {
@@ -82,7 +82,7 @@ sealed class AutoRepairTab {
     object ChatListTab : Tab {
         override val options: TabOptions
             @Composable
-            get() = createTabOptions("Chat", painterResource(MR.images.chat), 0u)
+            get() = createTabOptions("", painterResource(MR.images.chat), 0u)
 
         @Composable
         override fun Content() {

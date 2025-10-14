@@ -16,7 +16,9 @@ private val LightColorScheme = lightColorScheme(
     background = md_theme_light_background,
     onBackground = md_theme_light_onBackground,
     outline = md_theme_light_outline,
-    primaryContainer = md_theme_light_primaryContainer
+    primaryContainer = md_theme_light_primaryContainer,
+    tertiary = md_theme_light_tertiary
+
 )
 
 private val DarkColorScheme = darkColorScheme(
